@@ -1,7 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using Juegoteca.Biblioteca.Interfaces;
+﻿using Juegoteca.Biblioteca.Interfaces;
 using Juegoteca.Biblioteca.Modelos;
 
 namespace Juegoteca.Biblioteca.Gestores;
@@ -66,19 +63,20 @@ public class GestorVideojuegos : IGestorVideojuegos
         JuegosDisponibles.Clear();
     }
 
-    // Se implementan a fondo en la rama feature/algoritmos
     public void QuickSort(List<Videojuego> lista)
     {
-        throw new NotImplementedException("Se implementará en la rama feature/algoritmos.");
+        var ordenamiento = new QuickSort();
+        ordenamiento.OrdenarQuickSort(lista);
     }
 
     public List<Videojuego> MergeSort(List<Videojuego> lista)
     {
-        throw new NotImplementedException("Se implementará en la rama feature/algoritmos.");
+        var ordenamiento = new MergeSort();
+        return ordenamiento.OrdenarMergeSort(lista);
     }
 
     public int BusquedaBinaria(string titulo)
     {
-        throw new NotImplementedException("Se implementará en la rama feature/algoritmos.");
+        return Gestores.BusquedaBinaria.BuscarPorTitulo(JuegosDisponibles, titulo);
     }
 }
