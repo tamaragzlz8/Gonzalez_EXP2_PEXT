@@ -1,6 +1,7 @@
-﻿using System.Collections.Generic;
-using Juegoteca.Biblioteca.Gestores;
+﻿using Juegoteca.Biblioteca.Gestores;
 using Juegoteca.Biblioteca.Modelos;
+using Juegoteca.Tests.Datos;
+using System.Collections.Generic;
 using Xunit;
 
 namespace Juegoteca.Tests;
@@ -11,7 +12,7 @@ public class GestorVideojuegosTests
 
     public GestorVideojuegosTests()
     {
-        _gestor = CrearGestorPoblado();
+        _gestor = DatosPrueba.GestorPoblado();
     }
 
     private static GestorVideojuegos CrearGestorPoblado()
